@@ -1,0 +1,8 @@
+build/
+dist/
+*.obj
+*.pdb
+*.ilk
+*.exp
+*.lib
+!**/openxr/lib/*.lib
