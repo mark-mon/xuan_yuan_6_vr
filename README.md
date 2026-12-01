@@ -61,10 +61,13 @@ to `config.txt` when the menu closes.
 mod/        the game-side mod (version.dll proxy, 32-bit): Unity/Mono layer, stereo rendering, menu, theme
 xrbridge/   XrBridgeHost.exe (64-bit OpenXR host) + the client library the mod links
 docs/       FINDINGS.md (engine facts, every technical decision, test results), BUILDING.md
-licenses/   third-party licenses
+licenses/   third-party licenses (the project itself: LICENSE, GPL-3.0)
 ```
 
 See [docs/BUILDING.md](docs/BUILDING.md) to build from source, and [docs/FINDINGS.md](docs/FINDINGS.md) for how it works.
+
+## License
+GPL-3.0, see [LICENSE](LICENSE). Bundled third-party code keeps its own license (below).
 
 ## Credits
 - Third-party code: Dear ImGui (MIT), MinHook (BSD-2-Clause), the OpenXR SDK loader and headers (Apache-2.0).
